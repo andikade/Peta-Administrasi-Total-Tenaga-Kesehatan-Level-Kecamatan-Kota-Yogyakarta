@@ -1,0 +1,41 @@
+var wms_layers = [];
+
+
+        var lyr_OSMStandard_0 = new ol.layer.Tile({
+            'title': 'OSM Standard',
+            'opacity': 1.000000,
+            
+            
+            source: new ol.source.XYZ({
+            attributions: '&nbsp;&middot; <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, CC-BY-SA</a>',
+                url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+            })
+        });
+var format_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1 = new ol.format.GeoJSON();
+var features_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1 = format_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.readFeatures(json_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.addFeatures(features_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1);
+var lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1 = new ol.layer.Vector({
+                declutter: false,
+                source:jsonSource_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1, 
+                style: style_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1,
+                popuplayertitle: 'Responsi Andika Dwi D_SPIP A_2502010003 — kota_yogyakarta_kc',
+                interactive: true,
+    title: 'Responsi Andika Dwi D_SPIP A_2502010003 — kota_yogyakarta_kc<br />\
+    <img src="styles/legend/ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1_0.png" /> 22 - 26<br />\
+    <img src="styles/legend/ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1_1.png" /> 26 - 34,6<br />\
+    <img src="styles/legend/ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1_2.png" /> 34,6 - 43,4<br />\
+    <img src="styles/legend/ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1_3.png" /> 43,4 - 53,4<br />\
+    <img src="styles/legend/ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1_4.png" /> 53,4 - 66<br />' });
+
+lyr_OSMStandard_0.setVisible(true);lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.setVisible(true);
+var layersList = [lyr_OSMStandard_0,lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1];
+lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.set('fieldAliases', {'fid': 'fid', 'WADMKC': 'WADMKC', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Perawat': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Perawat', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Bidan': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Bidan', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kefarmasian': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kefarmasian', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Masyarakat': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Masyarakat', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Lingkungan': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Lingkungan', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Gizi': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Gizi', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Medis': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Medis', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Kesehatan Psikologi Klinis': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Kesehatan Psikologi Klinis', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Keteknisan Medis': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Keteknisan Medis', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Teknik Biomedika': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Teknik Biomedika', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Total Tenaga Kesehatan': 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Total Tenaga Kesehatan', });
+lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.set('fieldImages', {'fid': 'TextEdit', 'WADMKC': 'TextEdit', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Perawat': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Bidan': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kefarmasian': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Masyarakat': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Lingkungan': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Gizi': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Medis': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Kesehatan Psikologi Klinis': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Keteknisan Medis': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Teknik Biomedika': 'Range', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Total Tenaga Kesehatan': 'Range', });
+lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.set('fieldLabels', {'fid': 'no label', 'WADMKC': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Perawat': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Bidan': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kefarmasian': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Masyarakat': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Kesehatan Lingkungan': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Tenaga Kesehatan - Tenaga Gizi': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Medis': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Kesehatan Psikologi Klinis': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Keteknisan Medis': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Jumlah Tenaga Teknik Biomedika': 'no label', 'Jumlah Tenaga Kesehatan Menurut Kecamatan di Kota Yogyakarta, 2025 — Sheet1_Total Tenaga Kesehatan': 'no label', });
+lyr_ResponsiAndikaDwiD_SPIPA_2502010003kota_yogyakarta_kc_1.on('precompose', function(evt) {
+    evt.context.globalCompositeOperation = 'normal';
+});
